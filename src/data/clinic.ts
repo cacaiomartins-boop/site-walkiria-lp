@@ -23,7 +23,7 @@ export const clinic = {
   fotoOnlinePequena: "/img/walkiria-online-sm.webp",
   fotoEspelho: "/img/walkiria-espelho.webp",
   fotoEspelhoPequena: "/img/walkiria-espelho-sm.webp",
-  atende: "100% online, de onde você estiver",
+  atende: "Atendimento online, Brasil e exterior",
 };
 
 export const mensagens = {
@@ -50,10 +50,10 @@ export const menu = [
 ];
 
 export const capa = {
-  chapeu: "Psicóloga · Sexóloga · 100% online",
+  chapeu: "Psicóloga · Sexóloga · Terapeuta de casais",
   titulo: ["Quando o desejo se cala,", "vale escutar o que ele diz."],
   texto:
-    "Terapia sexual e terapia de casal 100% online, com a escuta de quem acompanha pessoas e casais há mais de 40 anos. Sem pressa, sem julgamento e com sigilo.",
+    "Terapia sexual e terapia de casal, com atendimento online para o Brasil e o exterior. Escuta de quem acompanha pessoas e casais há mais de 40 anos, sem pressa, sem julgamento e com sigilo.",
   selo: "Psicóloga e sexóloga · CRP 04/5894 · ",
   cartoes: [
     { palavra: "Desejo", linha: "baixo desejo e libido" },
@@ -82,7 +82,7 @@ export const sobre = {
   chapeu: "Quem vai te escutar",
   titulo: ["Mais de quatro décadas ", "ao lado de pessoas e casais"],
   paragrafos: [
-    "Sou a Walkíria, psicóloga e sexóloga, com formação em terapia de casal. Atendo mulheres, homens e casais que enfrentam dificuldades ligadas à sexualidade, à intimidade e ao relacionamento.",
+    "Sou Walkíria Fernandes, psicóloga e sexóloga, com formação em terapia de casal. Atendo mulheres, homens e casais que enfrentam dificuldades ligadas à sexualidade, à intimidade e ao relacionamento.",
     "Meu trabalho parte da Terapia Cognitivo-Comportamental (TCC): entender os pensamentos, as emoções e os comportamentos que mantêm o problema e, em conjunto, construir caminhos mais leves para viver a sexualidade e a relação.",
     "Cada história é única. Meu papel é oferecer um espaço seguro, acolhedor e sem julgamentos, onde falar de sexo seja possível.",
   ],
@@ -90,7 +90,7 @@ export const sobre = {
     { rotulo: "Registro", valor: "CRP 04/5894" },
     { rotulo: "Atuação", valor: "Mais de 40 anos" },
     { rotulo: "Abordagem", valor: "Terapia Cognitivo-Comportamental" },
-    { rotulo: "Atendimento", valor: "Adultos e casais, 100% online" },
+    { rotulo: "Atendimento", valor: "Adultos e casais, online (Brasil e exterior)" },
   ],
   frases: ["Sem pressa", "Sem julgamento", "Sigilo profissional", "Escuta de verdade", "Desejo e intimidade", "No seu ritmo"],
   linkDoctoralia: "Ver o perfil no Doctoralia",
@@ -225,23 +225,23 @@ export const atendimento = {
     {
       nome: "A primeira consulta",
       texto:
-        "Online, por vídeo, em ambiente reservado. É um momento de escuta e de avaliação do que está acontecendo, sem exigir nada de você.",
+        "Online, pelo Google Meet. É o momento de conversarmos sobre o que está acontecendo com você, para que eu possa identificar os fatores que dão origem e os que mantêm a situação que você está trazendo. Depois dessa identificação, explico como será o seu processo terapêutico, os valores e as formas de pagamento, caso você deseje ter o meu acompanhamento.",
       desenho: "tela" as DesenhoNome,
     },
     {
       nome: "O plano, no seu ritmo",
       texto:
-        "Combinamos a frequência das sessões e os próximos passos. Se for útil, o parceiro ou a parceira participa, e outros profissionais de saúde entram quando necessário.",
+        "Quando houver necessidade, será solicitada a participação do parceiro ou da parceira, e haverá a indicação de outros profissionais de saúde, caso seja preciso avaliar fatores físicos.",
       desenho: "caminho" as DesenhoNome,
     },
   ],
-  nota: "O atendimento é 100% online, por vídeo, de onde você estiver. O valor da consulta é combinado diretamente pelo WhatsApp.",
+  nota: "Atendimento online para o Brasil e o exterior, de onde você estiver. O valor da primeira consulta é combinado pelo WhatsApp.",
 };
 
 export const faq = [
   {
     p: "O atendimento é presencial ou online?",
-    r: "O atendimento é 100% online, por vídeo, e não há consultas presenciais. Atendo pessoas e casais de qualquer lugar do Brasil e do exterior. Basta um local reservado e uma boa conexão de internet.",
+    r: "O atendimento é online, pelo Google Meet, e não há consultas presenciais. Atendo pessoas e casais de qualquer lugar do Brasil e do exterior. Basta um local reservado e uma boa conexão de internet.",
   },
   {
     p: "Preciso levar o meu parceiro ou parceira?",
@@ -261,7 +261,7 @@ export const faq = [
   },
   {
     p: "Quanto custa?",
-    r: "O valor é combinado diretamente pelo WhatsApp, junto com os horários disponíveis. Os atendimentos são particulares, e é possível emitir nota fiscal para pedir reembolso ao seu convênio, quando ele permitir.",
+    r: "O valor da primeira consulta é combinado pelo WhatsApp. Trabalho com pacotes de sessões, e isso será explicado na primeira consulta, de avaliação.",
   },
   {
     p: "O que eu conto aqui fica em sigilo?",
@@ -292,7 +292,7 @@ export const conversa = {
   periodos: ["Manhã", "Tarde", "Noite", "Ainda não sei"],
 };
 
-export const abertura = { linha: "Psicóloga · Sexóloga · 100% online" };
+export const abertura = { linha: "Psicóloga · Sexóloga · Terapeuta de casais" };
 
 export const aviso =
   "Este site tem caráter informativo e não substitui consulta ou avaliação profissional. Em caso de violência, ligue 180 (Central de Atendimento à Mulher) ou 190. Em sofrimento emocional intenso, o CVV atende 24 horas pelo 188.";

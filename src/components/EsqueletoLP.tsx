@@ -35,7 +35,7 @@ export function RodapeLP() {
             <span className="font-serif text-[1.45rem] leading-none">{clinic.nome}</span>
           </span>
           <p className="text-[14px] text-creme/80">
-            {clinic.titulo} · {clinic.crp} · Atendimento 100% online
+            {clinic.titulo} · {clinic.crp} · Atendimento online, Brasil e exterior
           </p>
         </div>
         <div className="mt-8 border-t border-creme/12 pt-6 text-[13px] leading-relaxed text-creme/60">

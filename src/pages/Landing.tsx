@@ -51,7 +51,7 @@ function TemasLP() {
 // Faixa de confiança logo abaixo do topo: o que a pessoa precisa saber para dar o primeiro passo.
 function Confianca() {
   const itens = [
-    { t: "100% online", d: "de onde você estiver" },
+    { t: "Online", d: "Brasil e exterior" },
     { t: clinic.crp, d: "psicóloga registrada" },
     { t: "Sigilo", d: "e sem julgamento" },
     { t: "Mais de 40 anos", d: "ao lado de pessoas e casais" },

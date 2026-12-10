@@ -3,18 +3,18 @@ import { clinic, faq } from "../data/clinic";
 type Meta = { titulo: string; descricao: string; indexar: boolean };
 
 const padrao: Meta = {
-  titulo: "Walkíria Fernandes | Psicóloga e sexóloga, terapia 100% online (CRP 04/5894)",
+  titulo: "Walkíria Fernandes | Psicóloga e sexóloga, terapia online (CRP 04/5894)",
   descricao:
-    "Terapia sexual e terapia de casal 100% online com a psicóloga e sexóloga Walkíria Fernandes (CRP 04/5894): baixo desejo feminino, intimidade, dor e dificuldades sexuais, com sigilo e sem julgamento.",
+    "Terapia sexual e terapia de casal online, para o Brasil e o exterior, com a psicóloga e sexóloga Walkíria Fernandes (CRP 04/5894): baixo desejo feminino, intimidade, dor e dificuldades sexuais, com sigilo e sem julgamento.",
   indexar: true,
 };
 
 export function metaDe(rota: string): Meta {
   if (rota === "/")
     return {
-      titulo: "Terapia sexual e de casal 100% online | Walkíria Fernandes, psicóloga e sexóloga",
+      titulo: "Terapia sexual e de casal online | Walkíria Fernandes, psicóloga e sexóloga",
       descricao:
-        "Baixo desejo, intimidade, dor e dificuldades sexuais, terapia de casal 100% online com a psicóloga e sexóloga Walkíria Fernandes (CRP 04/5894). Converse pelo WhatsApp, com sigilo.",
+        "Baixo desejo, intimidade, dor e dificuldades sexuais, terapia de casal online, Brasil e exterior, com a psicóloga e sexóloga Walkíria Fernandes (CRP 04/5894). Converse pelo WhatsApp, com sigilo.",
       indexar: true,
     };
   if (rota === "/privacidade")
