@@ -1,0 +1,373 @@
+@import "tailwindcss";
+
+/* Paleta da Walkíria: bege e rosé (acolhimento), vinho (presença), dourado (o fio que une) */
+@theme {
+  --font-serif: "Cormorant Variable", Georgia, "Times New Roman", serif;
+  --font-sans: "Hanken Grotesk Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-papel: #f6efe8; /* fundo principal (bege) */
+  --color-creme: #fdf9f4; /* fundo claro e cartões */
+  --color-areia: #ebdfd2; /* fundo quente */
+  --color-linha: #dccabb; /* bordas finas */
+  --color-petala: #f1ddd6; /* fundo rosé claro */
+  --color-rose: #a9655f; /* traços dos desenhos */
+  --color-rose-suave: #d4a59d; /* desenhos delicados */
+  --color-vinho: #5e1f30; /* cor principal e botões */
+  --color-noite: #36141d; /* rodapé e seções escuras */
+  --color-ouro: #7f5a1e; /* itálico e chapéu (texto) */
+  --color-mel: #e6c88e; /* destaque sobre o escuro */
+  --color-dourado: #c39a54; /* fio dourado e pontos */
+  --color-tinta: #2b1f22; /* texto */
+  --color-suave: #66565a; /* texto secundário */
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--color-papel);
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.07;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+    color: var(--color-vinho);
+    margin: 0;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  img,
+  svg {
+    max-width: 100%;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ouro);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--color-petala);
+    color: var(--color-vinho);
+  }
+  button {
+    font: inherit;
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container-site {
+    width: 100%;
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-inline: clamp(20px, 4.5vw, 56px);
+  }
+  .secao {
+    position: relative;
+    padding-block: clamp(72px, 12svh, 140px);
+  }
+  @media (min-width: 1024px) and (min-height: 640px) {
+    .fit-section {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-block: 88px 40px;
+    }
+  }
+  .chapeu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-ouro);
+  }
+  .chapeu::before {
+    content: "";
+    width: 34px;
+    height: 1px;
+    background: currentColor;
+    flex: none;
+  }
+  .titulo {
+    font-size: clamp(2.25rem, min(4.6vw, 8svh), 4.25rem);
+  }
+  .titulo em,
+  .destaque {
+    color: var(--color-ouro);
+    font-style: italic;
+  }
+  .tom-escuro h1,
+  .tom-escuro h2,
+  .tom-escuro h3 {
+    color: var(--color-creme);
+  }
+  .tom-escuro .chapeu,
+  .tom-escuro .titulo em,
+  .tom-escuro .destaque {
+    color: var(--color-mel);
+  }
+
+  .botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    transition:
+      background-color 0.35s,
+      color 0.35s,
+      border-color 0.35s,
+      box-shadow 0.35s,
+      translate 0.35s;
+  }
+  .botao:hover {
+    translate: 0 -2px;
+  }
+  .botao-cheio {
+    background: var(--color-vinho);
+    color: var(--color-creme);
+    box-shadow: 0 16px 30px -18px rgba(94, 31, 48, 0.7);
+  }
+  .botao-cheio:hover {
+    background: var(--color-noite);
+  }
+  .botao-linha {
+    color: var(--color-vinho);
+    border-color: color-mix(in srgb, var(--color-vinho) 38%, transparent);
+  }
+  .botao-linha:hover {
+    background: var(--color-vinho);
+    color: var(--color-creme);
+  }
+  .botao-claro {
+    background: var(--color-creme);
+    color: var(--color-vinho);
+  }
+  .botao-claro:hover {
+    background: var(--color-mel);
+  }
+  .botao-ouro {
+    background: var(--color-dourado);
+    color: var(--color-noite);
+  }
+  .botao-ouro:hover {
+    background: var(--color-mel);
+  }
+
+  .link-fio {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--color-vinho);
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+    transition: gap 0.3s;
+  }
+  .link-fio:hover {
+    gap: 14px;
+  }
+
+  .arco {
+    border-radius: 999px 999px 24px 24px;
+  }
+  .cartao {
+    background: var(--color-creme);
+    border: 1px solid var(--color-linha);
+    border-radius: 24px;
+  }
+  .traco {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+  .grao {
+    position: relative;
+    isolation: isolate;
+  }
+  .grao::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .22  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+  .linha-mask {
+    padding-block: 0.1em;
+    margin-block: -0.1em;
+    padding-inline: 0.06em;
+    margin-inline: -0.06em;
+  }
+  .rolar-x {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .rolar-x::-webkit-scrollbar {
+    display: none;
+  }
+
+  .abertura {
+    display: none;
+  }
+  html.intro .abertura {
+    display: flex;
+  }
+  html.intro body {
+    overflow: hidden;
+  }
+
+  /* texto corrido das páginas internas */
+  .prosa p {
+    margin: 0 0 1.1em;
+    font-size: 18px;
+    color: color-mix(in srgb, var(--color-tinta) 88%, transparent);
+  }
+  .prosa h2 {
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    margin: 1.6em 0 0.5em;
+  }
+  .prosa a {
+    color: var(--color-vinho);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prosa ul {
+    margin: 0 0 1.2em;
+    padding-left: 1.2em;
+  }
+  .prosa li {
+    margin-bottom: 0.4em;
+    font-size: 18px;
+  }
+}
+
+/* movimento contínuo (fora do @layer de propósito) */
+@keyframes flutuar {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -9px;
+  }
+}
+@keyframes balancar {
+  0%,
+  100% {
+    rotate: -1.6deg;
+  }
+  50% {
+    rotate: 1.8deg;
+  }
+}
+@keyframes girar {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes cintilar {
+  0%,
+  100% {
+    opacity: 0.35;
+    scale: 0.85;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.08;
+  }
+}
+html.motion .flutua {
+  animation: flutuar 7s ease-in-out infinite;
+}
+html.motion .balanca {
+  animation: balancar 9s ease-in-out infinite;
+  transform-origin: 50% 100%;
+}
+html.motion .gira {
+  animation: girar 36s linear infinite;
+  transform-origin: 50% 50%;
+}
+html.motion .cintila {
+  animation: cintilar 4.6s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* estados iniciais das animações (só com movimento ligado; o boot.js libera tudo se o JavaScript falhar) */
+html.motion:not(.sem-motion) [data-reveal],
+html.motion:not(.sem-motion) [data-grupo] > *,
+html.motion:not(.sem-motion) [data-hero] {
+  opacity: 0;
+}
+html.motion:not(.sem-motion) [data-titulo] {
+  visibility: hidden;
+}
+.preenche {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Lenis (rolagem suave) */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* manifesto: palavras apagadas até a rolagem acendê-las */
+html.motion:not(.sem-motion) .palavra {
+  opacity: 0.2;
+}
+
+/* faixa de frases */
+@keyframes correr {
+  to {
+    translate: -50% 0;
+  }
+}
+html.motion .faixa {
+  animation: correr 46s linear infinite;
+}
