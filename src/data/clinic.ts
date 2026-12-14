@@ -5,9 +5,8 @@ export const clinic = {
   primeiroNome: "Walkíria",
   titulo: "Psicóloga e sexóloga",
   crp: "CRP 04/5894",
-  // PENDENTE: ela não passou o WhatsApp. O Doctoralia só mostra "(31) 99240..." (número cortado).
-  // Trocar aqui (só dígitos, com 55 na frente) assim que ela confirmar.
-  whatsapp: "5531999999999",
+  // WhatsApp Business da Walkíria (informado por ela em 11/12/2026)
+  whatsapp: "5531992402355",
   whatsappVisivel: "",
   email: "", // PENDENTE: ela não passou e-mail
   instagram: "", // PENDENTE: o Doctoralia diz "acesse meu Instagram", mas não mostra o endereço
@@ -205,6 +204,7 @@ export const temas: Tema[] = [
 
 export const outrosTemas = [
   "Compulsão sexual",
+  "Uso problemático de pornografia",
   "Ejaculação retardada",
   "Relacionamentos abusivos",
   "Baixa autoestima",
@@ -286,6 +286,7 @@ export const conversa = {
     "Terapia de casal",
     "Dificuldade sexual masculina",
     "Dor ou dificuldade de orgasmo",
+    "Uso problemático de pornografia",
     "Ainda não sei explicar",
   ],
   pergunta2: "Qual período costuma ser melhor para você?",
