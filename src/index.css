@@ -111,8 +111,7 @@
   .titulo {
     font-size: clamp(2.25rem, min(4.6vw, 8svh), 4.25rem);
   }
-  .titulo em,
-  .destaque {
+  .titulo em {
     color: var(--color-ouro);
     font-style: italic;
   }
@@ -122,8 +121,7 @@
     color: var(--color-creme);
   }
   .tom-escuro .chapeu,
-  .tom-escuro .titulo em,
-  .tom-escuro .destaque {
+  .tom-escuro .titulo em {
     color: var(--color-mel);
   }
 
@@ -166,21 +164,6 @@
     background: var(--color-vinho);
     color: var(--color-creme);
   }
-  .botao-claro {
-    background: var(--color-creme);
-    color: var(--color-vinho);
-  }
-  .botao-claro:hover {
-    background: var(--color-mel);
-  }
-  .botao-ouro {
-    background: var(--color-dourado);
-    color: var(--color-noite);
-  }
-  .botao-ouro:hover {
-    background: var(--color-mel);
-  }
-
   .link-fio {
     display: inline-flex;
     align-items: center;
@@ -225,32 +208,6 @@
     mix-blend-mode: multiply;
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .22  0 0 0 .22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   }
-  .linha-mask {
-    padding-block: 0.1em;
-    margin-block: -0.1em;
-    padding-inline: 0.06em;
-    margin-inline: -0.06em;
-  }
-  .rolar-x {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-  .rolar-x::-webkit-scrollbar {
-    display: none;
-  }
-
-  .abertura {
-    display: none;
-  }
-  html.intro .abertura {
-    display: flex;
-  }
-  html.intro body {
-    overflow: hidden;
-  }
-
   /* texto corrido das páginas internas */
   .prosa p {
     margin: 0 0 1.1em;
@@ -286,48 +243,18 @@
     translate: 0 -9px;
   }
 }
-@keyframes balancar {
-  0%,
-  100% {
-    rotate: -1.6deg;
-  }
-  50% {
-    rotate: 1.8deg;
-  }
-}
 @keyframes girar {
   to {
     rotate: 360deg;
   }
 }
-@keyframes cintilar {
-  0%,
-  100% {
-    opacity: 0.35;
-    scale: 0.85;
-  }
-  50% {
-    opacity: 1;
-    scale: 1.08;
-  }
-}
 html.motion .flutua {
   animation: flutuar 7s ease-in-out infinite;
-}
-html.motion .balanca {
-  animation: balancar 9s ease-in-out infinite;
-  transform-origin: 50% 100%;
 }
 html.motion .gira {
   animation: girar 36s linear infinite;
   transform-origin: 50% 50%;
 }
-html.motion .cintila {
-  animation: cintilar 4.6s ease-in-out infinite;
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
 /* estados iniciais das animações (só com movimento ligado; o boot.js libera tudo se o JavaScript falhar) */
 html.motion:not(.sem-motion) [data-reveal],
 html.motion:not(.sem-motion) [data-grupo] > *,
@@ -355,19 +282,4 @@ html.lenis body {
 }
 .lenis.lenis-smooth iframe {
   pointer-events: none;
-}
-
-/* manifesto: palavras apagadas até a rolagem acendê-las */
-html.motion:not(.sem-motion) .palavra {
-  opacity: 0.2;
-}
-
-/* faixa de frases */
-@keyframes correr {
-  to {
-    translate: -50% 0;
-  }
-}
-html.motion .faixa {
-  animation: correr 46s linear infinite;
 }

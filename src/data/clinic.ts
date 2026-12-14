@@ -22,8 +22,8 @@ export const clinic = {
   instagram: contatoTxt.instagram ?? "",
   instagramUsuario: contatoTxt.instagramUsuario ?? "",
   doctoralia: contatoTxt.doctoralia,
-  // PENDENTE: domínio (ela quer algo como sexologawalkiriafernandes.com.br, com W e K).
-  siteUrl: "",
+  // Endereço oficial, sem barra no fim: usado no canonical, no sitemap e nos dados para o Google.
+  siteUrl: "https://www.sexologawalkiriafernandes.com",
   // Geradas por scripts/fotos.mjs a partir das fotos escolhidas no painel.
   foto: "/img/auto/capa.webp",
   fotoPequena: "/img/auto/capa-sm.webp",

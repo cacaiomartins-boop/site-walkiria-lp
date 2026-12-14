@@ -5,7 +5,7 @@ import { Desenho } from "../components/art/Desenho";
 import { BotaoWhats, Magnetico } from "../components/Botoes";
 import { Ancora } from "../components/Ancora";
 import { IconeSeta } from "../components/Icones";
-import { comMovimento, depoisDaAbertura, gsap, ScrollTrigger, SplitText, useGSAP } from "../motion/gsap";
+import { comMovimento, gsap, ScrollTrigger, SplitText, useGSAP } from "../motion/gsap";
 
 export function Capa() {
   const ref = useRef<HTMLElement>(null);
@@ -46,7 +46,7 @@ export function Capa() {
         if (fios.length) tl.from(fios, { drawSVG: 0, duration: 2.2, stagger: 0.25, ease: "power2.inOut" }, 0.6);
       };
       gsap.set(resto, { y: 26 });
-      const parar = depoisDaAbertura(entrar);
+      entrar();
 
       // a foto desce um pouco mais devagar que a página
       const img = raiz.querySelector(".foto-img");
@@ -59,7 +59,6 @@ export function Capa() {
       }
       return () => {
         morto = true;
-        parar();
         ScrollTrigger.getAll().forEach((s) => s.trigger === raiz && s.kill());
       };
     },

@@ -14,5 +14,5 @@ export function render(url: string) {
   );
 }
 
-export { headDe } from "./lib/seo";
+export { headDe, resumoParaIA } from "./lib/seo";
 export { clinic } from "./data/clinic";

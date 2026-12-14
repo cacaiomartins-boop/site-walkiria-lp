@@ -48,7 +48,6 @@ export function PaginaPrivacidade() {
           <h2>O que o site coleta</h2>
           <p>
             Este site não tem cadastro, não usa cookies de rastreamento e não grava o que você escreve na seção de contato.
-           
           </p>
           <h2>Contato pelo WhatsApp</h2>
           <p>
