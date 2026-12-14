@@ -1,0 +1,23 @@
+{
+  "whatsapp": "5531992402355",
+  "mensagem": "Olá, Walkíria! Vim pelo seu site e gostaria de saber como funciona a primeira consulta.",
+  "instagram": "",
+  "instagramUsuario": "",
+  "doctoralia": "https://www.doctoralia.com.br/walkiria-fernandes/psicologo-sexologo/belo-horizonte",
+  "atende": "Atendimento online, Brasil e exterior",
+  "chapeu": "Vamos conversar",
+  "titulo": {
+    "inicio": "O primeiro passo é",
+    "destaque": "uma conversa"
+  },
+  "texto": "Marque o que mais combina com o seu momento e abra a conversa no WhatsApp com a mensagem já pronta. Você pode editar tudo antes de enviar.",
+  "pergunta": "O que mais combina com o seu momento?",
+  "opcoes": [
+    "Queda do desejo",
+    "Terapia de casal",
+    "Dificuldade sexual masculina",
+    "Dor ou dificuldade de orgasmo",
+    "Uso problemático de pornografia",
+    "Ainda não sei explicar"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "lista": [
+    {
+      "pergunta": "O atendimento é presencial ou online?",
+      "resposta": "O atendimento é online, pelo Google Meet, e não há consultas presenciais. Atendo pessoas e casais de qualquer lugar do Brasil e do exterior. Basta um local reservado e uma boa conexão de internet."
+    },
+    {
+      "pergunta": "Preciso levar o meu parceiro ou parceira?",
+      "resposta": "Não é obrigatório. Muitas pessoas começam sozinhas, e a participação da parceria entra quando for útil e todos estiverem de acordo. A terapia de casal, claro, é feita em conjunto."
+    },
+    {
+      "pergunta": "Tenho vergonha de falar sobre sexo. Isso é normal?",
+      "resposta": "É muito comum. Você conta apenas o que se sentir à vontade para contar, no seu ritmo. A psicóloga conduz a conversa com cuidado, sem julgamento e sem expor você."
+    },
+    {
+      "pergunta": "Como funciona a primeira consulta?",
+      "resposta": "É uma conversa de escuta e de avaliação: entender o que traz você aqui, há quanto tempo, o que já foi tentado e o que você espera. Ao final, conversamos sobre os próximos passos."
+    },
+    {
+      "pergunta": "Quanto tempo dura a terapia?",
+      "resposta": "Depende de cada história e de cada objetivo, então não há prazo fixo. Durante o processo, vamos conversando sobre o andamento e ajustando o caminho junto com você."
+    },
+    {
+      "pergunta": "Quanto custa?",
+      "resposta": "O valor da primeira consulta é combinado pelo WhatsApp. Trabalho com pacotes de sessões, e isso será explicado na primeira consulta, de avaliação."
+    },
+    {
+      "pergunta": "O que eu conto aqui fica em sigilo?",
+      "resposta": "Sim. O sigilo é uma obrigação do Código de Ética Profissional do Psicólogo. Tudo o que for conversado em atendimento é confidencial."
+    }
+  ]
+}

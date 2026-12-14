@@ -1,0 +1,23 @@
+{
+  "chapeu": "Como funciona",
+  "titulo": {
+    "inicio": "Do primeiro contato",
+    "destaque": "ao seu ritmo"
+  },
+  "texto": "Um passo de cada vez, sem exposição desnecessária. Você decide o que contar e quando.",
+  "passos": [
+    {
+      "nome": "Uma conversa pelo WhatsApp",
+      "texto": "Você conta, em poucas palavras, o que a trouxe até aqui. Tiramos dúvidas sobre horários e funcionamento."
+    },
+    {
+      "nome": "A primeira consulta",
+      "texto": "Online, pelo Google Meet. É o momento de conversarmos sobre o que está acontecendo com você, para que eu possa identificar os fatores que dão origem e os que mantêm a situação que você está trazendo. Depois dessa identificação, explico como será o seu processo terapêutico, os valores e as formas de pagamento, caso você deseje ter o meu acompanhamento."
+    },
+    {
+      "nome": "O plano, no seu ritmo",
+      "texto": "Quando houver necessidade, será solicitada a participação do parceiro ou da parceira, e haverá a indicação de outros profissionais de saúde, caso seja preciso avaliar fatores físicos."
+    }
+  ],
+  "nota": "Atendimento online para o Brasil e o exterior, de onde você estiver. O valor da primeira consulta é combinado pelo WhatsApp."
+}

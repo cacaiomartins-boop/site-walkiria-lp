@@ -1,0 +1,215 @@
+# Formulário de edição do site (Pages CMS). Cada item abaixo é uma tela do painel.
+media:
+  input: public/fotos
+  output: /fotos
+  categories: [image]
+  rename: safe
+
+settings:
+  content:
+    merge: true
+  config: false
+
+content:
+  - name: inicio
+    label: "1. Início (topo)"
+    type: file
+    path: src/conteudo/inicio.json
+    fields:
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título principal"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - { name: texto, label: "Texto abaixo do título", type: text, required: true }
+      - name: foto
+        label: "Foto do topo"
+        description: "Foto em pé (vertical) fica melhor. JPG, PNG ou WEBP, de até 4 MB."
+        type: image
+        required: true
+        options: { extensions: [jpg, jpeg, png, webp], maxsize: 4MB }
+      - name: cartoes
+        label: "Três destaques abaixo do botão"
+        type: object
+        list: { min: 3, max: 3, collapsible: { collapsed: true, summary: "{palavra}" } }
+        fields:
+          - { name: palavra, label: "Palavra", type: string, required: true }
+          - { name: linha, label: "Explicação curta", type: string, required: true }
+      - name: destaques
+        label: "Faixa colorida (o CRP aparece sozinho)"
+        type: object
+        list: { min: 3, max: 3, collapsible: { collapsed: true, summary: "{titulo}" } }
+        fields:
+          - { name: titulo, label: "Destaque", type: string, required: true }
+          - { name: linha, label: "Explicação curta", type: string, required: true }
+
+  - name: reconheca
+    label: "2. Talvez você se reconheça"
+    type: file
+    path: src/conteudo/reconheca.json
+    fields:
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - name: frases
+        label: "Frases"
+        type: string
+        list: { min: 3, max: 6 }
+      - { name: nota, label: "Observação abaixo das frases", type: text, required: true }
+      - name: foto
+        label: "Foto desta seção"
+        description: "Foto em pé (vertical) fica melhor. JPG, PNG ou WEBP, de até 4 MB."
+        type: image
+        required: true
+        options: { extensions: [jpg, jpeg, png, webp], maxsize: 4MB }
+
+  - name: temas
+    label: "3. Temas que acolho"
+    type: file
+    path: src/conteudo/temas.json
+    fields:
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - name: cartoes
+        label: "Cartões de temas"
+        type: object
+        list: { min: 1, max: 8, collapsible: { collapsed: true, summary: "{nome}" } }
+        fields:
+          - { name: nome, label: "Nome do tema", type: string, required: true }
+          - { name: chamada, label: "Texto do cartão", type: text, required: true }
+          - name: desenho
+            label: "Desenho"
+            type: select
+            required: true
+            options:
+              values:
+                - { value: chama, label: "Chama" }
+                - { value: aneis, label: "Anéis" }
+                - { value: folha, label: "Folha" }
+                - { value: flor, label: "Flor" }
+                - { value: fios, label: "Fios" }
+                - { value: dialogo, label: "Balões de conversa" }
+                - { value: tela, label: "Tela" }
+                - { value: espelho, label: "Espelho" }
+                - { value: caminho, label: "Caminho" }
+      - name: outros
+        label: "Também atendo"
+        description: "Um tema por linha, sem ponto no final."
+        type: string
+        list: true
+
+  - name: como-funciona
+    label: "4. Como funciona"
+    type: file
+    path: src/conteudo/como-funciona.json
+    fields:
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - { name: texto, label: "Texto abaixo do título", type: text, required: true }
+      - name: passos
+        label: "Passos"
+        type: object
+        list: { min: 3, max: 3, collapsible: { collapsed: true, summary: "{nome}" } }
+        fields:
+          - { name: nome, label: "Nome do passo", type: string, required: true }
+          - { name: texto, label: "Explicação", type: text, required: true }
+      - { name: nota, label: "Observação no final", type: text, required: true }
+
+  - name: sobre
+    label: "5. Sobre mim"
+    type: file
+    path: src/conteudo/sobre.json
+    fields:
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - name: paragrafos
+        label: "Parágrafos"
+        type: text
+        list: { min: 1, max: 6 }
+      - name: dados
+        label: "Ficha (registro, atuação, abordagem...)"
+        type: object
+        list: { min: 2, max: 6, collapsible: { collapsed: true, summary: "{rotulo}" } }
+        fields:
+          - { name: rotulo, label: "Nome do campo", type: string, required: true }
+          - { name: valor, label: "Informação", type: string, required: true }
+      - { name: linkDoctoralia, label: "Texto do link do Doctoralia", type: string, required: true }
+      - name: foto
+        label: "Sua foto"
+        description: "Foto em pé (vertical) fica melhor. JPG, PNG ou WEBP, de até 4 MB."
+        type: image
+        required: true
+        options: { extensions: [jpg, jpeg, png, webp], maxsize: 4MB }
+
+  - name: perguntas
+    label: "6. Perguntas frequentes"
+    type: file
+    path: src/conteudo/perguntas.json
+    fields:
+      - name: lista
+        label: "Perguntas"
+        description: "Lembrete do Conselho de Psicologia: não prometer cura ou resultado e não usar depoimentos de pacientes."
+        type: object
+        list: { min: 1, max: 20, collapsible: { collapsed: true, summary: "{pergunta}" } }
+        fields:
+          - { name: pergunta, label: "Pergunta", type: string, required: true }
+          - { name: resposta, label: "Resposta", type: text, required: true }
+
+  - name: contato
+    label: "7. WhatsApp e contato"
+    type: file
+    path: src/conteudo/contato.json
+    fields:
+      - name: whatsapp
+        label: "Número do WhatsApp"
+        description: "Só números, começando com 55 e o DDD. Exemplo: 5531999998888"
+        type: string
+        required: true
+        pattern: { regex: "^55[0-9]{10,11}$", message: "Digite só números: 55, DDD e telefone." }
+      - { name: mensagem, label: "Mensagem que chega pronta no WhatsApp", type: text, required: true }
+      - name: instagram
+        label: "Endereço do Instagram (opcional)"
+        description: "O link completo, começando com https://"
+        type: string
+        pattern: { regex: "^(https://.+)?$", message: "Comece com https://" }
+      - { name: instagramUsuario, label: "Nome no Instagram (opcional)", type: string }
+      - name: doctoralia
+        label: "Endereço do perfil no Doctoralia"
+        type: string
+        required: true
+        pattern: { regex: "^https://.+", message: "Comece com https://" }
+      - { name: atende, label: "Frase sobre o atendimento (rodapé)", type: string, required: true }
+      - { name: chapeu, label: "Linha pequena acima do título", type: string, required: true }
+      - name: titulo
+        label: "Título"
+        type: object
+        fields:
+          - { name: inicio, label: "Primeira parte", type: string, required: true }
+          - { name: destaque, label: "Segunda parte (em destaque)", type: string, required: true }
+      - { name: texto, label: "Texto abaixo do título", type: text, required: true }
+      - { name: pergunta, label: "Pergunta acima das opções", type: string, required: true }
+      - name: opcoes
+        label: "Opções que a pessoa pode marcar"
+        type: string
+        list: { min: 2, max: 10 }

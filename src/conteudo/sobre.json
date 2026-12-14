@@ -1,0 +1,32 @@
+{
+  "chapeu": "Quem vai te escutar",
+  "titulo": {
+    "inicio": "Mais de quatro décadas",
+    "destaque": "ao lado de pessoas e casais"
+  },
+  "paragrafos": [
+    "Sou Walkíria Fernandes, psicóloga e sexóloga, com formação em terapia de casal. Atendo mulheres, homens e casais que enfrentam dificuldades ligadas à sexualidade, à intimidade e ao relacionamento.",
+    "Meu trabalho parte da Terapia Cognitivo-Comportamental (TCC): entender os pensamentos, as emoções e os comportamentos que mantêm o problema e, em conjunto, construir caminhos mais leves para viver a sexualidade e a relação.",
+    "Cada história é única. Meu papel é oferecer um espaço seguro, acolhedor e sem julgamentos, onde falar de sexo seja possível."
+  ],
+  "dados": [
+    {
+      "rotulo": "Registro",
+      "valor": "CRP 04/5894"
+    },
+    {
+      "rotulo": "Atuação",
+      "valor": "Mais de 40 anos"
+    },
+    {
+      "rotulo": "Abordagem",
+      "valor": "Terapia Cognitivo-Comportamental"
+    },
+    {
+      "rotulo": "Atendimento",
+      "valor": "Adultos e casais, online (Brasil e exterior)"
+    }
+  ],
+  "linkDoctoralia": "Ver o perfil no Doctoralia",
+  "foto": "/fotos/walkiria-sobre.webp"
+}

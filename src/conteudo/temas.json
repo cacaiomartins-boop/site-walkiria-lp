@@ -1,0 +1,37 @@
+{
+  "chapeu": "Com o que posso ajudar",
+  "titulo": {
+    "inicio": "Temas que",
+    "destaque": "acolho"
+  },
+  "cartoes": [
+    {
+      "nome": "Baixo desejo feminino",
+      "chamada": "Quando a vontade some e fica a culpa, a distância ou o medo de ser cobrada.",
+      "desenho": "chama"
+    },
+    {
+      "nome": "Terapia de casal",
+      "chamada": "Conflitos que se repetem, distância emocional e perda de intimidade.",
+      "desenho": "aneis"
+    },
+    {
+      "nome": "Dificuldades sexuais masculinas",
+      "chamada": "Ansiedade de desempenho, ejaculação precoce e dificuldade de ereção.",
+      "desenho": "folha"
+    },
+    {
+      "nome": "Dor, vaginismo e orgasmo",
+      "chamada": "Dor na penetração, medo do sexo e dificuldade de chegar ao orgasmo.",
+      "desenho": "flor"
+    }
+  ],
+  "outros": [
+    "Compulsão sexual",
+    "Uso problemático de pornografia",
+    "Ejaculação retardada",
+    "Relacionamentos abusivos",
+    "Baixa autoestima",
+    "Ansiedade e depressão ligadas ao relacionamento"
+  ]
+}

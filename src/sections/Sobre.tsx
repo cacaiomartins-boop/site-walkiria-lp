@@ -65,20 +65,3 @@ export function Sobre() {
     </section>
   );
 }
-
-// Faixa de frases que corre devagar entre as seções.
-export function Faixa() {
-  const itens = [...sobre.frases, ...sobre.frases, ...sobre.frases, ...sobre.frases];
-  return (
-    <div className="overflow-hidden border-y border-linha bg-petala py-5" aria-hidden="true">
-      <div className="faixa flex w-max items-center gap-10">
-        {itens.map((f, i) => (
-          <span key={i} className="flex items-center gap-10 whitespace-nowrap font-serif text-[1.35rem] italic text-vinho">
-            {f}
-            <span className="h-2.5 w-2.5 rounded-full bg-dourado" />
-          </span>
-        ))}
-      </div>
-    </div>
-  );
-}

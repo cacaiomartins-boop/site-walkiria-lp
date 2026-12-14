@@ -1,0 +1,37 @@
+{
+  "chapeu": "Psicóloga · Sexóloga · Terapeuta de casais",
+  "titulo": {
+    "inicio": "Quando o desejo se cala,",
+    "destaque": "vale escutar o que ele diz."
+  },
+  "texto": "Terapia sexual e terapia de casal, com atendimento online para o Brasil e o exterior. Escuta de quem acompanha pessoas e casais há mais de 40 anos, sem pressa, sem julgamento e com sigilo.",
+  "foto": "/fotos/walkiria-capa.webp",
+  "cartoes": [
+    {
+      "palavra": "Desejo",
+      "linha": "baixo desejo e libido"
+    },
+    {
+      "palavra": "Casal",
+      "linha": "intimidade e vínculo"
+    },
+    {
+      "palavra": "Prazer",
+      "linha": "orgasmo, dor e desempenho"
+    }
+  ],
+  "destaques": [
+    {
+      "titulo": "Online",
+      "linha": "Brasil e exterior"
+    },
+    {
+      "titulo": "Sigilo",
+      "linha": "e sem julgamento"
+    },
+    {
+      "titulo": "Mais de 40 anos",
+      "linha": "ao lado de pessoas e casais"
+    }
+  ]
+}
